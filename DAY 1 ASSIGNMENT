@@ -1,0 +1,42 @@
+Difference between Qa and Qc
+QA
+In QA where we prevent the defects before they happen
+IN QA we will check  wheather we are following the process are not
+we will be creating testing processes and setting standards and improving development methods
+QA makes sure the development process are correct so errors dont occur 
+
+
+QC
+Quality control tells about the product
+we will find defects in finished product 
+and developers will correct the defects
+
+
+EXPLAIN ABOUT QA TESTNG ?
+QA testing is done by tester 
+in QA testing we will check the entire process untill the product is confirned
+QA will check the entire process wheather it is working together are not 
+QA will check all the modules
+QA is conducted after the whole software has been built
+QA tester will talk with developers , bussiness stakeholders and piror tester 
+In QA will perform different type of testing
+In QA testing we will make sure the final product is making the customer expectations
+
+
+EXPLAIN STLC WITH 
+
+   Requirement analysis
+   Testing planning 
+   Test case development 
+  Environment set up 
+  Text execution
+  Test cycle closure
+ In requirement analysis we will study software requirements 
+  In test planning the qa team plans the testing strategy cases and prepare test data
+  for automation they will prepare test script
+ In environment setup we will prepare the hardware software and tools needed for testing like selenium
+ iN test execution we will execute testcases and we will report if we have bugs 
+ In test cycle closure testing team evaluates the testing process  and prepare the summary report 
+
+
+
